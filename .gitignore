@@ -1,0 +1,48 @@
+# Licensed / bulky inputs (the attached Bloomberg export folders)
+Market Crash Modeling - Alternative Data/
+Market Crash Modeling - Global_Equities/
+# All downloaded inputs (NSE, Yahoo, Bloomberg-derived): re-create with data/download_all.py. Check each provider's terms before redistributing.
+data/raw/
+# Derived from NSE prices
+results/phase4_quotes.csv.gz
+# Contains daily NIFTY returns from the licensed Bloomberg series
+results/phase5_events.csv
+# Personal project descriptor (contains personal details)
+01_IV_Surface_Variance_Gamma.md
+# Local agent configuration
+.claude/
+# Caches
+__pycache__/
+.pytest_cache/
+*.pyc
+results/phase4_params.pkl
+.claude/settings.local.json
+
+# Everything here is derived from the licensed Bloomberg series: keep local
+results/*
+!results/.gitkeep
+figures/*
+!figures/.gitkeep
+
+# --- added before publishing ---
+.git_backup_*/
+.venv/
+.ruff_cache/
+.ipynb_checkpoints/
+.env
+.env.*
+*.key
+*.pem
+0[0-9]_*.md
+HANDOFF.md
+**/resume_bullets.md
+**/interview_questions.md
+**/resume_and_interview.md
+**/make_private_docs.py
+build/
+data/processed/
+data/processed_oos/
+*.pkl
+*.log
+data/*.log
+*.pdf
